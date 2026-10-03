@@ -15,3 +15,12 @@ class Solution:
                 root=root.right
             else:
                 return root
+
+'''LCA is the lowest common node at which both p and q split
+Approach: Start from absolute root, go left if both p,q are smaller and 
+right if both p,q are bigger than current root
+Then acc to movement, next node becomes the root.
+
+If there is a point, where both p and q are not agreeing to same-side movement, 
+that is where they are splitting--LCA. Or, if the current root itself is one of p or q, 
+that becomes their LCA {For this problem, every node is a root and descendant of itself}'''
