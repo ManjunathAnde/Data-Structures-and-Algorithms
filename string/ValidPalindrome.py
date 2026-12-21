@@ -3,7 +3,8 @@
 
 # Approach: Have two pointers: one at start and one at end. Keep bringing them towards each other one step 
 #at a time and whenever both point to a different value, return false.
-#Do until left>=right
+#Do until left>=right and whenever a non alphanumeric character comes, keep skipping until valid char on one end so 
+#that the right and left are equal spaces away from their respective start positions.
 
 # Time: O(n) - one pass 
 # Space: O(1) - only two fixed variables
