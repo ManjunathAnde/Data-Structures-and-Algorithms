@@ -35,3 +35,5 @@ class Solution:
 
 # A given stirng may start with a closing bracket and a check for opening bracket at that point will go through an empty stack
 #so we have to prevent the crash by introducing an empty stack check.
+
+#space is o of n for something like "(((((("
