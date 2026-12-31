@@ -53,7 +53,9 @@ class Solution:
             l2=l2.next if l2 else None
 
         return dummy.next
-        
+
+#Even after we run out of nodes in both lists, if there is a carry left, 
+# total will be 0+0+1, so another node with value 1 gets created
 
         
 
